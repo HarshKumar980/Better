@@ -1,0 +1,65 @@
+.comment-form {
+  background: #f9f9f9;
+  padding: 24px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  border: 1px solid #eee;
+}
+
+.comment-form h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.comment-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.comment-form .form-group {
+  margin-bottom: 16px;
+}
+
+.comment-form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+  display: block;
+}
+
+.comment-form input,
+.comment-form textarea,
+.comment-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.comment-form input:focus,
+.comment-form textarea:focus,
+.comment-form select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.comment-form button {
+  align-self: flex-start;
+  padding: 12px 32px;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .comment-form {
+    padding: 16px;
+  }
+
+  .comment-form button {
+    align-self: stretch;
+  }
+}

@@ -1,0 +1,101 @@
+.book-detail {
+  background: white;
+  border-radius: 8px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.btn-back {
+  background: transparent;
+  color: #667eea;
+  padding: 8px 12px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.btn-back:hover {
+  background-color: rgba(102, 126, 234, 0.1);
+}
+
+.book-header {
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #eee;
+}
+
+.book-info h1 {
+  font-size: 36px;
+  color: #667eea;
+  margin-bottom: 8px;
+}
+
+.book-author {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.book-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.meta-item {
+  color: #666;
+}
+
+.meta-item strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.book-description {
+  margin-top: 20px;
+  color: #666;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.comments-section {
+  margin-top: 40px;
+}
+
+.comments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.comments-header h2 {
+  font-size: 24px;
+  color: #667eea;
+}
+
+@media (max-width: 768px) {
+  .book-detail {
+    padding: 20px;
+  }
+
+  .book-info h1 {
+    font-size: 28px;
+  }
+
+  .book-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .comments-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,143 @@
+.comment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.comment-list-empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px dashed #ddd;
+}
+
+.comment-item {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 0;
+  transition: box-shadow 0.3s ease;
+}
+
+.comment-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.comment-display {
+  padding: 16px;
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.comment-author {
+  font-weight: 600;
+  color: #333;
+}
+
+.comment-rating {
+  color: #ffc107;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.comment-date {
+  font-size: 12px;
+  color: #999;
+  margin-left: auto;
+}
+
+.comment-content {
+  color: #666;
+  line-height: 1.6;
+  margin: 12px 0;
+  font-size: 15px;
+}
+
+.comment-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+}
+
+.comment-actions button {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.comment-edit {
+  padding: 16px;
+  background: #f9f9f9;
+}
+
+.comment-edit .form-group {
+  margin-bottom: 12px;
+}
+
+.comment-edit label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+  display: block;
+  font-size: 14px;
+}
+
+.comment-edit input,
+.comment-edit textarea,
+.comment-edit select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.comment-edit input:focus,
+.comment-edit textarea:focus,
+.comment-edit select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.comment-edit .button-group {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.comment-edit .button-group button {
+  flex: 1;
+  padding: 8px;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .comment-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .comment-date {
+    margin-left: 0;
+  }
+
+  .comment-actions {
+    flex-direction: column;
+  }
+
+  .comment-actions button {
+    width: 100%;
+  }
+}
